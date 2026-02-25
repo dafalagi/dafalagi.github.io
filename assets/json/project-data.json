@@ -72,8 +72,8 @@
             "Implemented management features including reservation management, guest check-in, and reporting tools.",
             "Integrated third-party services such as payment gateways, notification systems, and mailing services.",
             "Collaborated with marketing team to optimize promotional campaigns.",
-            "Ensured data security and compliance with industry standards for online transactions.",
-            "Integrated real-time availability and pricing updates."
+            "Implemented locking mechanism to prevent double bookings and ensure data integrity.",
+            "Added membership points system to enhance customer loyalty and engagement."
         ],
         "techStack": ["PHP", "Laravel", "PostgreSQL"],
         "liveLink": "https://grandiahotel.com/"
@@ -149,11 +149,11 @@
         "buttonColor": "green",
         "description": "A comprehensive e-commerce platform engineered to provide a seamless online shopping experience. The system encompasses a wide range of features, including product browsing, shopping cart management, and order tracking, all designed to enhance user engagement and drive sales.",
         "contributions": [
-            "Developed product catalog and browsing functionalities.",
-            "Implemented shopping cart and checkout processes.",
-            "Integrated real-time notifications for product updates.",
+            "Integrated Redis for background tasks to enhance performance and scalability.",
+            "Developed functionality-rich shopping cart and checkout flows.",
+            "Integrated real-time notifications to inform admin of low stock levels.",
             "Optimized user experience through responsive design and intuitive navigation.",
-            "Implemented order tracking features."
+            "Implemented order tracking features to provide customers with real-time updates."
         ],
         "techStack": ["PHP", "Laravel", "PostgreSQL", "Livewire", "Tailwind CSS", "Redis"],
         "liveLink": "https://github.com/dafalagi/e-commerce-trial"
